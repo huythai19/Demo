@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #eef2ff 0%, #f7fafc 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-card {
+  width: min(100%, 420px);
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 28px;
+  box-shadow: 0 20px 60px rgba(78, 115, 255, 0.14);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  color: #263859;
+}
+
+form {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.95rem 1rem;
+  border: 1px solid #d7e0ff;
+  border-radius: 999px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #5e7df4;
+  box-shadow: 0 0 0 4px rgba(94, 125, 244, 0.12);
+}
+
+button {
+  border: none;
+  padding: 0 1.3rem;
+  border-radius: 999px;
+  background: #586efa;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #3f57dd;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+li {
+  padding: 0.85rem 1rem;
+  border: 1px solid #e8efff;
+  border-radius: 16px;
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+li:hover {
+  background: #f3f6ff;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: #7b8db7;
+  opacity: 0.75;
+}
+
+.hint {
+  margin-top: 1rem;
+  color: #5c6b84;
+  font-size: 0.95rem;
+}
